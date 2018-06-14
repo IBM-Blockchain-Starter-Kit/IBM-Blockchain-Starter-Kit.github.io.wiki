@@ -1,6 +1,12 @@
-Welcome to the IBM-Blockchain-Starter-Kit.github.io wiki!
+# Welcome to the IBM Blockchain Starter Kit!
 
-Initial tasks...
+## Goals
+
+* Support first blockchain cloud deployment and exploration for novice user
+* Support typical Blockchain MVP production architecture
+* Share as much well tested modular code as possible between both
+
+## Initial tasks
 
 * Transfer in ping chaincode and api repositories
 * Transfer in Simon's starter kit repository
