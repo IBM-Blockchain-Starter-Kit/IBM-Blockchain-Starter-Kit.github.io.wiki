@@ -16,11 +16,11 @@ If you find a bug in the source code, you can help us by submitting an issue to 
 
 We use GitHub to host code, to track issues and feature requests, as well as accept pull requests.
 
-We use [Github Flow](https://guides.github.com/introduction/flow/index.html) to ...:
+We use our own forks and [Github Flow](https://guides.github.com/introduction/flow/index.html) to deliver changes to the code:
 
-* Fork the repo and create your branch from master.
-* If you've added code that should be tested, add tests.
-* If you've changed APIs, update the documentation.
-* Ensure the test suite passes.
-* Make sure your code lints.
-* Issue that pull request!
+1. Fork the repo and create your branch from `master`.
+2. If you've added code that should be tested, add tests.
+3. If you've changed any externals, update the documentation.
+4. Ensure the tests all still pass.
+5. Include a descriptive and the [Developer Certificate of Origin (DCO) sign-off](https://github.com/probot/dco#how-it-works) on all commit messages.
+6. Issue a pull request!
