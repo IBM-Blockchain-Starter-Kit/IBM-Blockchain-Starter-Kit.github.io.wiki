@@ -2,7 +2,7 @@ _These are draft contributing guidelines which should live in each repo once the
 
 # Contributing to Blockchain Starter Kit
 
-We welcome contributions! These are the guidelines we try to follow while working on the starter kit.
+These are the guidelines we try to follow while working on the starter kit. We welcome contributions!
 
 ## Got a Question or Problem?
 
@@ -21,8 +21,8 @@ We use our own forks and [Github Flow](https://guides.github.com/introduction/fl
 1. Fork the repo and create your branch from `master`.
 2. If you've added code that should be tested, add tests.
 3. If you've changed any externals, update the documentation.
-4. Ensure the tests all still pass.
-5. Include a descriptive and the [Developer Certificate of Origin (DCO) sign-off](https://github.com/probot/dco#how-it-works) on all commit messages.
+4. Ensure all the tests pass.
+5. Include a descriptive message and the [Developer Certificate of Origin (DCO) sign-off](https://github.com/probot/dco#how-it-works) on all commit messages.
 6. Issue a pull request!
 
 ## Git cheatsheet
