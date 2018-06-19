@@ -25,6 +25,11 @@ We use our own forks and [Github Flow](https://guides.github.com/introduction/fl
 5. Include a descriptive message and the [Developer Certificate of Origin (DCO) sign-off](https://github.com/probot/dco#how-it-works) on all commit messages.
 6. Issue a pull request!
 
+## Coding Style
+
+* 2 spaces for indentation rather than tabs.
+* Please to try to be consistent with the rest of the code and conform to lint rules where they are provided.
+
 ## Git cheatsheet
 
 Clone your forked repository:
@@ -38,6 +43,10 @@ Add original repository as the upstream remote:
 Make your changes in a new git branch:
 
 `git checkout -b my-fix-branch upstream/master`
+
+Add changes:
+
+`git add .`
 
 Commit your changes including the DCO sign-off:
 
