@@ -24,3 +24,25 @@ We use our own forks and [Github Flow](https://guides.github.com/introduction/fl
 4. Ensure the tests all still pass.
 5. Include a descriptive and the [Developer Certificate of Origin (DCO) sign-off](https://github.com/probot/dco#how-it-works) on all commit messages.
 6. Issue a pull request!
+
+## Git cheatsheet
+
+Clone your forked repository:
+
+`git clone <forked_repository>`
+
+Add original repository as the upstream remote:
+
+`git remote add upstream <original_repository>`
+
+Make your changes in a new git branch:
+
+`git checkout -b my-fix-branch upstream/master`
+
+Commit your changes including the DCO sign-off:
+
+`git commit -s`
+
+Push your branch to GitHub:
+
+`git push origin my-fix-branch`
