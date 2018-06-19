@@ -44,7 +44,7 @@ Make your changes in a new git branch:
 
 `git checkout -b my-fix-branch upstream/master`
 
-Add changes:
+Add changes for committing:
 
 `git add .`
 
@@ -55,3 +55,9 @@ Commit your changes including the DCO sign-off:
 Push your branch to GitHub:
 
 `git push origin my-fix-branch`
+
+### Git resources
+
+* [Git Handbook](https://guides.github.com/introduction/git-handbook/)
+* [Git Guide](http://rogerdudler.github.io/git-guide/)
+* [Git homepage](https://www.git-scm.com)
