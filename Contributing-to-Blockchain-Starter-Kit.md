@@ -42,7 +42,10 @@ Add original repository as the upstream remote:
 
 Make your changes in a new git branch:
 
-`git checkout -b my-fix-branch upstream/master`
+```
+git fetch upstream master
+git checkout -b my-fix-branch upstream/master
+```
 
 Add changes for committing:
 
