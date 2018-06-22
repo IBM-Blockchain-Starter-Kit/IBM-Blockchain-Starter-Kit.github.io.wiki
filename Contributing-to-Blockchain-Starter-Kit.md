@@ -41,11 +41,15 @@ git config --global user.email johndoe@example.com
 
 Clone your forked repository:
 
-`git clone <forked_repository>`
+```
+git clone <forked_repository>
+```
 
 Add original repository as the upstream remote:
 
-`git remote add upstream <original_repository>`
+```
+git remote add upstream <original_repository>
+```
 
 Make your changes in a new git branch:
 
@@ -56,15 +60,21 @@ git checkout -b my-fix-branch upstream/master
 
 Add changes for committing:
 
-`git add .`
+```
+git add .
+```
 
 Commit your changes including the DCO sign-off:
 
-`git commit -s`
+```
+git commit -s
+```
 
 Push your branch to GitHub:
 
-`git push origin my-fix-branch`
+```
+git push origin my-fix-branch
+```
 
 ### Git resources
 
