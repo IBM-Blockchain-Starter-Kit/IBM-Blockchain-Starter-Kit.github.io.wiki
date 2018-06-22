@@ -32,6 +32,13 @@ We use our own forks and [Github Flow](https://guides.github.com/introduction/fl
 
 ## Git cheatsheet
 
+Configure your identity:
+
+```
+git config --global user.name "John Doe"
+git config --global user.email johndoe@example.com
+```
+
 Clone your forked repository:
 
 `git clone <forked_repository>`
