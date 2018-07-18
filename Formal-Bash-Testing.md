@@ -4,7 +4,7 @@
 * Stubbing is not applied to expressions within `$()` stored in variables
 * Environment variables will be effective within script executed in `bats run` context only if exported within the test, but will be effective without being exported in the test when executed in bash `source <program>` context
 * Stubbing commands within tests may interfere with identical commands used in setup hook
-* Stub state is saved regardless of test results, which leads to unexpected behavior
+* Stub state is saved locally in the file structure, which can lead to unexpected behavior
 
 ### Concerns about efficiency of testing:
 My understanding of unit testing is that we eliminate all external dependencies (using stubs) with a goal of ensuring that all portions of the code are being exercised and are producing expected results with varying inputs.
