@@ -4,7 +4,6 @@
 * Stubbing is not applied to expressions within `$()` stored in variables
 * Environment variables will be effective within script executed in `bats run` context only if exported within the test, but will be effective without being exported in the test when executed in bash `source <program>` context
 * Stubbing commands within tests may interfere with identical commands used in setup hook
-Several times ran into issue that the bats run context doesn’t raise errors, despite checking bats status variable
 * Stub state is saved regardless of test results, which leads to unexpected behavior
 
 ### Concerns about efficiency of testing:
