@@ -5,7 +5,7 @@
 3. Environment variables will be effective within script executed in `bats run` context only if exported within the test, but will be effective without being exported in the test when executed in bash `source <program>` context
 4. Stubbing commands within tests may interfere with identical commands used in setup hook
 5. Stub state is saved locally in the file structure, which can lead to unexpected behavior
-> Number 5 would definitely be nice to fix/work around somehow. There's an [issue open](https://github.com/jasonkarns/bats-mock/issues/3) already and it might be possible to contribute a fix, and/or create our own helper function to do some stub clean-up. Probably worth opening our own issue for this. (JT)
+> If you hit number 5 there is now a cleanup_stubs helper which you can add to the teardown function. (JT)
 
 ### Concerns about efficiency of testing:
 My understanding of unit testing is that we eliminate all external dependencies (using stubs) with a goal of ensuring that all portions of the code are being exercised and are producing expected results with varying inputs.
