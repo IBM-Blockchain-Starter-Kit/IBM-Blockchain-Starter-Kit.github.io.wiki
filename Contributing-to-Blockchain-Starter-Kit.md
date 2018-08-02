@@ -20,7 +20,7 @@ We use our own forks and [Github Flow](https://guides.github.com/introduction/fl
 
 1. Fork the repo and create your branch from `master`.
 2. If you've added code that should be tested, add tests.
-3. If you've changed any externals, update the documentation.
+3. If you've added any new features or made breaking changes, update the documentation.
 4. Ensure all the tests pass.
 5. Include a descriptive message and the [Developer Certificate of Origin (DCO) sign-off](https://github.com/probot/dco#how-it-works) on all commit messages.
 6. Issue a pull request!
