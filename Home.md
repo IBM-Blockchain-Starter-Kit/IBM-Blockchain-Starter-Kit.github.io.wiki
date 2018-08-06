@@ -2,11 +2,14 @@
 
 This kit is intended to simplify the process of setting up Hyperledger blockchain projects by providing a bootstrap for the chaincode, API, and UI layers. It supports production using Hyperledger Fabric and Hyperledger Composure.
 
-## Chaincode layer: Users can build chaincodes using go lang and Node Js for Fabric and Js for Composure.
+## Chaincode layer
+ Users can build chaincodes using go lang and Node Js for Fabric and Js for Composure.
 
-## API layer: under production
+## API layer
+ under production
 
-## UI layer: under production
+## UI layer
+ under production
 
 ## Goals
 
