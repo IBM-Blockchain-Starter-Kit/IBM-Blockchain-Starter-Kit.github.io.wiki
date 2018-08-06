@@ -2,6 +2,12 @@
 
 This kit is intended to simplify the process of setting up Hyperledger blockchain projects by providing a bootstrap for the chaincode, API, and UI layers. It supports production using Hyperledger Fabric and Hyperledger Composure.
 
+## Goals
+
+* Support first blockchain cloud deployment and exploration for novice user
+* Support typical Blockchain MVP production architecture
+* Share as much well tested modular code as possible between both
+
 ## Chaincode layer
  Users can build chaincodes using go lang and Node Js for Fabric and Js for Composure.
 
@@ -10,12 +16,6 @@ This kit is intended to simplify the process of setting up Hyperledger blockchai
 
 ## UI layer
  under production
-
-## Goals
-
-* Support first blockchain cloud deployment and exploration for novice user
-* Support typical Blockchain MVP production architecture
-* Share as much well tested modular code as possible between both
 
 ## Progress
 We are currently tracking work items using [ZenHub](https://app.zenhub.com/)
