@@ -20,7 +20,8 @@ Under production
 Under production
 
 ## Progress
-A working version of the chaincode layer exists. [Click Here](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/chaincode)
+A working version of the chaincode layer exists.[Click Here](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/chaincode)
+
 We are currently tracking work items using [ZenHub](https://app.zenhub.com/)
 
 ## Resources 
