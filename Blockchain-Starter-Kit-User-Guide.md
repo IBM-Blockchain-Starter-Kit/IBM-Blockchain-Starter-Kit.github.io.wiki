@@ -6,7 +6,7 @@
   - [Toolchains](#toolchains)
 - [Command Line Interfaces](#command-line-interfaces)
 - [Create a Blockchain project](#create-a-blockchain-project)
-  - [Chaincode Layer](chaincode-layer)
+  - [Chaincode Layer](1.-chaincode-layer)
   - [API Layer](api-layer)
   - [UI Layer](ui-layer)
 - [Samples](#samples)
