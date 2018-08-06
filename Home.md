@@ -8,6 +8,9 @@ This kit is intended to simplify the process of setting up Hyperledger blockchai
 * Support typical Blockchain MVP production architecture
 * Share as much well tested modular code as possible between both
 
+## Structure
+This starter kit provides support for 3 components, and is therefore split into 3 layers: Chaincode, API and UI.
+
     ### Chaincode layer
     Users can build chaincodes using go lang and Node Js for Fabric and Js for Composure.
 
