@@ -1,7 +1,7 @@
 # IBM Blockchain Starter Kit 
 
 ## Table of Contents 
-- [Introduction(#introduction)
+- [Introduction](#introduction)
 - [Tools](#tools)
   * [Toolchains](#toolchains)
     + [Chaincode](#chaincode-toolchain)
