@@ -1,4 +1,4 @@
-# Welcome to the IBM Blockchain Starter Kit!
+
 
 This kit is intended to simplify the process of setting up Hyperledger blockchain projects by providing a bootstrap for the chaincode, API, and UI layers. It supports production using Hyperledger Fabric and Hyperledger Composure.
 
