@@ -3,7 +3,7 @@
 ## Table of Contents 
 - [Introduction](#introduction)
 - [Tools](#tools)
- - [Toolchains](#toolchains)
+  - [Toolchains](#toolchains)
 - [Command Line Interfaces](#command-line-interfaces)
 - [Samples](#samples)
 
@@ -34,4 +34,3 @@ Check out the toolchains **[here](https://github.com/IBM-Blockchain-Starter-Kit/
 ### Command Line Interfaces
 
 ## Samples
-
