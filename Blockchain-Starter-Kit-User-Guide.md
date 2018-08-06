@@ -20,7 +20,7 @@ If you would like to contribute to the kit, check out our [contributing guide](h
 
 ### Toolchains
 
-For each layer of the application stack, we have created a custom [bluemix toolchain](https://console.bluemix.net/docs/services/ContinuousDelivery/toolchains_about.html#toolchains_about) template that configures the relevant development environment with version tracking and continuous integration for building/testing/deploying. 
+For each layer of the application stack, we have created a custom [bluemix toolchain](https://console.bluemix.net/docs/services/ContinuousDelivery/toolchains_about.html#toolchains_about) template that configures the relevant development environment with version tracking and continuous integration for building/testing/deploying source code updates. 
 
 Check out the toolchains **[here](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain)**.
 
