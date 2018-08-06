@@ -1,5 +1,13 @@
 # Welcome to the IBM Blockchain Starter Kit!
 
+This kit is intended to simplify the process of setting up Hyperledger blockchain projects by providing a bootstrap for the chaincode, API, and UI layers. It supports production using Hyperledger Fabric and Hyperledger Composure.
+
+##Chaincode layer: Users can build chaincodes using go lang and Node Js for Fabric and Js for Composure.
+
+##API layer: under production
+
+##UI layer: under production
+
 ## Goals
 
 * Support first blockchain cloud deployment and exploration for novice user
@@ -7,5 +15,4 @@
 * Share as much well tested modular code as possible between both
 
 ## Progress
-
 We are currently tracking work items using [ZenHub](https://app.zenhub.com/)
