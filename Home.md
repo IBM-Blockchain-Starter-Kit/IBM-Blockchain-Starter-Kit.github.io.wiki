@@ -19,3 +19,5 @@ This kit is intended to simplify the process of setting up Hyperledger blockchai
 
 ## Progress
 We are currently tracking work items using [ZenHub](https://app.zenhub.com/)
+
+## Resources 
