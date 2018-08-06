@@ -5,6 +5,8 @@
 - [Tools](#tools)
   - [Toolchains](#toolchains)
 - [Command Line Interfaces](#command-line-interfaces)
+- [Create a Blockchain project](#create-a-blockchain-project)
+- [Chaincode layer](chaincode-layer)
 - [Samples](#samples)
 
 ## Introduction 
