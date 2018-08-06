@@ -8,7 +8,7 @@
 - [Create a Blockchain project](#create-a-blockchain-project)
   - [Chaincode Layer](#chaincode-layer)
   - [API Layer](#api-layer)
-  - [UI Layer](#UI-layer)
+  - [UI Layer](#ui-layer)
 - [Samples](#samples)
 
 ## Introduction 
