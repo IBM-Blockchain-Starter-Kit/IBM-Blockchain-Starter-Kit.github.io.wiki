@@ -42,6 +42,7 @@ For more details on the chaincode branch, click **[here](https://github.com/IBM-
 
 ### 2. API layer 
 This layer is still under production. 
+More details on this layer will be **[here](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/api)**
 ### 3. UI layer 
 This layer is still under production. 
 
