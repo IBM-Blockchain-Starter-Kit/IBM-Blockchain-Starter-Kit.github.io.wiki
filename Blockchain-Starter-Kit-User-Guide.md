@@ -38,13 +38,19 @@ Follow the steps below to set up and deploy the chaincode, API and UI layers.
 
 ### 1. Chaincode layer 
 
+## Choose your desired platform
+
+|One-Click Toolchain Creation|Platform|Language|
+|---------|----------|----------|
+|[![Deploy To Bluemix](https://console.ng.bluemix.net/devops/graphics/create_toolchain_button.png)](https://console.ng.bluemix.net/devops/setup/deploy/?repository=https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain&branch=chaincode&platform=go&bootstrapRepo=https://github.com/IBM-Blockchain-Starter-Kit/chaincode-bootstrap.git)| Fabric | GoLang
+
 For more details on the chaincode branch, click **[here](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/chaincode)**
 
 ### 2. API layer 
 This layer is still under production. 
 More details on this layer will be **[here](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/api)**
+
 ### 3. UI layer 
 This layer is still under production. 
-
 
 ## Samples
