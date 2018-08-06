@@ -1,7 +1,11 @@
 # IBM Blockchain Starter Kit 
 
-# Welcome to the IBM Blockchain Starter Kit!
 ## Table of Contents 
+- [Introduction](#introduction)
+- [Tools](#tools)
+- [Toolchains](#toolchains)
+- [Command Line Interfaces](#command-line-interfaces)
+- [Samples](#samples)
 
 ## Introduction 
 
@@ -30,5 +34,4 @@ Check out the toolchains **[here](https://github.com/IBM-Blockchain-Starter-Kit/
 ### Command Line Interfaces
 
 ## Samples
-
 
