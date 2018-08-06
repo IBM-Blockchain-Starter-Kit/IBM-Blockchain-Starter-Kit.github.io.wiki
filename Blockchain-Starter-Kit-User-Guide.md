@@ -1,5 +1,8 @@
 # IBM Blockchain Starter Kit 
 
+# Welcome to the IBM Blockchain Starter Kit!
+## Table of Contents 
+
 ## Introduction 
 
 This starter kit is intended to bootstrap your full-stack development experience building blockchain applications on top of Hyperledger frameworks.
@@ -27,6 +30,5 @@ Check out the toolchains **[here](https://github.com/IBM-Blockchain-Starter-Kit/
 ### Command Line Interfaces
 
 ## Samples
-
 
 
