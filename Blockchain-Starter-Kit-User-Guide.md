@@ -38,7 +38,7 @@ Follow the steps below to set up and deploy the chaincode, API and UI layers.
 
 ### 1. Chaincode layer 
 
-## Choose your desired platform
+#### Choose your desired platform
 
 |One-Click Toolchain Creation|Platform|Language|
 |---------|----------|----------|
