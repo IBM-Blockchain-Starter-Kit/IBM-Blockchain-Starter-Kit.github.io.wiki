@@ -33,4 +33,15 @@ Check out the toolchains **[here](https://github.com/IBM-Blockchain-Starter-Kit/
 
 ### Command Line Interfaces
 
+## Create a Blockchain project
+Follow the steps below to set up and deploy the chaincode, API and UI layers.
+
+### 1. Chaincode layer 
+
+### 2. API layer 
+This layer is still under production. 
+### 3. UI layer 
+This layer is still under production. 
+
+
 ## Samples
