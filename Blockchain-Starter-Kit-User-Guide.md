@@ -6,7 +6,7 @@
   - [Toolchains](#toolchains)
 - [Command Line Interfaces](#command-line-interfaces)
 - [Create a Blockchain project](#create-a-blockchain-project)
-  - [Chaincode Layer](1.-chaincode-layer)
+  - [Chaincode Layer](chaincode-layer)
   - [API Layer](api-layer)
   - [UI Layer](ui-layer)
 - [Samples](#samples)
@@ -40,7 +40,7 @@ Check out the toolchains **[here](https://github.com/IBM-Blockchain-Starter-Kit/
 ## Create a Blockchain project
 Follow the steps below to set up and deploy the chaincode, API and UI layers.
 
-### 1. Chaincode Layer 
+### Chaincode Layer 
 
 #### Choose your desired platform
 
@@ -50,11 +50,11 @@ Follow the steps below to set up and deploy the chaincode, API and UI layers.
 
 For more details on the chaincode branch, click **[here](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/chaincode)**
 
-### 2. API Layer 
+### API Layer 
 This layer is still under production. 
 More details on this layer will be **[here](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/api)**
 
-### 3. UI Layer 
+### UI Layer 
 This layer is still under production. 
 
 ## Samples
