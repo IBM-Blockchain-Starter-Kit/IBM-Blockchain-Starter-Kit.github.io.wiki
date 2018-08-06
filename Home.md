@@ -11,13 +11,13 @@ This kit is intended to simplify the process of setting up Hyperledger blockchai
 ## Structure
 This starter kit provides support for 3 components, and is therefore split into 3 layers: Chaincode, API and UI.
 
-    ### Chaincode layer
+    1. Chaincode layer
     Users can build chaincodes using go lang and Node Js for Fabric and Js for Composure.
 
-    API layer
+    2. API layer
     under production
 
-    UI layer
+    3. UI layer
     under production
 
 ## Progress
