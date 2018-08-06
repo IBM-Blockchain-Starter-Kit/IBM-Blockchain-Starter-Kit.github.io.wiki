@@ -11,14 +11,14 @@ This kit is intended to simplify the process of setting up Hyperledger blockchai
 ## Structure
 This starter kit provides support for 3 components, and is therefore split into 3 layers: Chaincode, API and UI.
 #### 1. Chaincode layer
-Users can build chaincodes using go lang and Node Js for Fabric and Js for Composure.
-Navigate to the chaincode branch of the blockchain-toolchain repository to setup your [chaincode](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/chaincode)! 
+* Users can build chaincodes using go lang and Node Js for Fabric and Js for Composure.
+* Navigate to the chaincode branch of the blockchain-toolchain repository to setup your [chaincode](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/chaincode)! 
 
 #### 2. API layer
-Under production
+* Under production
 
 #### 3. UI layer
-Under production
+* Under production
 
 ## Progress
 * A working version of the chaincode layer exists
