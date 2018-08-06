@@ -38,6 +38,8 @@ Follow the steps below to set up and deploy the chaincode, API and UI layers.
 
 ### 1. Chaincode layer 
 
+For more details on the chaincode branch, [click here] (https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/chaincode)!
+
 ### 2. API layer 
 This layer is still under production. 
 ### 3. UI layer 
