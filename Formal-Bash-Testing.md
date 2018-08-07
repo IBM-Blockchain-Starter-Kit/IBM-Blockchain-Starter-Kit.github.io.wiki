@@ -1,20 +1,3 @@
-# BATS Testing Framework
-
-## What is BATS?
-
-
-
-## Installing BATs
-
-## Stubbing
-
-## BATs Resources
-Once you have installed Bats, you will have access to the bats manuals
-
-```
-$ man 1 bats 
-$ man 7 bats
-```
 
 ### Lessons from hours of debugging:
 1. Stubbing only applies to bats `run <program>` context
