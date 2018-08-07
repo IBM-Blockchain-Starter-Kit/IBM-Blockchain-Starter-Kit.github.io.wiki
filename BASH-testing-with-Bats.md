@@ -22,10 +22,9 @@ $ man 7 bats
 ```
 **Further documentation is provided on the Bats Repositories:**
 
-Bats-core repository: https://github.com/bats-core/bats-core/blob/master/README.md
-
-Original Bats Repo: https://github.com/sstephenson/bats/wiki/ 
-                    https://github.com/sstephenson/bats/blob/master/README.md
+Bats-core repository README: https://github.com/bats-core/bats-core/blob/master/README.md 
+Original Bats repo wiki: https://github.com/sstephenson/bats/wiki/ 
+Original Bats repo README:https://github.com/sstephenson/bats/blob/master/README.md
 
 
 ## Lessons from hours of debugging:
