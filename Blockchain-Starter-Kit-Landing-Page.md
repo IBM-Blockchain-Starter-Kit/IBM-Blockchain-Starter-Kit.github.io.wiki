@@ -1,6 +1,4 @@
-# IBM Blockchain Starter Kit 
-
-## Introduction 
+# Introduction 
 
 This starter kit is intended to bootstrap your full-stack development experience building blockchain applications on top of Hyperledger frameworks.
 
@@ -16,15 +14,15 @@ There are also some [sample applications](#samples) which can demonstrate typica
 
 If you would like to contribute to the kit, check out our [contributing guide](https://github.com/IBM-Blockchain-Starter-Kit/IBM-Blockchain-Starter-Kit.github.io/wiki/Contributing-to-Blockchain-Starter-Kit).
 
-## Tools
+# Tools
 
-### Toolchains
+## Toolchains
 
 For each layer of the application stack, we have created a custom [bluemix toolchain](https://console.bluemix.net/docs/services/ContinuousDelivery/toolchains_about.html#toolchains_about) template. This template configures the relevant development environment with version tracking (cloning from [scaffolding](#scaffolding-code)) and continuous integration (using our [build-test-deploy framework](#command-line-interfaces-(wip)).
 
 Check out the toolchains [**here**](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain).
 
-### Scaffolding Code
+## Scaffolding Code
 
 We have created several repositories which can serve as the foundational structure and default configuration for each layer of the stack. 
 
@@ -39,12 +37,12 @@ We have created several repositories which can serve as the foundational structu
 **UI Layer: (WIP)**
 *Coming Soon...*
 
-### Command Line Interfaces (WIP)
+## Command Line Interfaces (WIP)
 
 We have built a comprehensive build-test-deploy framework for developing smart contracts within Hyperledger frameworks. This framework is used within the delivery pipelines created by the bluemix toolchains in this kit.  We are planning on releasing a contained CLI which employs these scripts soon!
 
 Check out the scripting library [**here**](https://github.com/IBM-Blockchain-Starter-Kit/build-lib).
 
-## Samples
+# Samples
 
-### Example 1
+## Example 1
