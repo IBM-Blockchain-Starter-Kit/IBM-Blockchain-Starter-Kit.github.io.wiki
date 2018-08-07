@@ -32,12 +32,18 @@ Note – Bats can also be installed using Homebrew, the npm package or in Docker
   2 tests, 0 failures 
   ```
 
- 
 Bats is TAP-compliant: 
-o	Automatic when not connected to terminal 
-o	To force TAP use “--tap” :  bats --tap test.bats 
-Sample output…
- 
+	Automatic when not connected to terminal 
+	To force TAP use “--tap” :
+```
+  bats --tap test.bats 
+```
+**Sample output:**
+```
+  1..2
+  ok 1 name of test one
+  ok 2 name of test two 
+```
 
 ## Stubbing
 
