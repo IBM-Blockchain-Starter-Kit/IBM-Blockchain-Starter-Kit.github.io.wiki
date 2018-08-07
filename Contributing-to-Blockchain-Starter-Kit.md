@@ -1,16 +1,24 @@
 _These are draft contributing guidelines which should live in each repo once they are complete_
 
+- [ ] build-lib
+
 # Contributing to Blockchain Starter Kit
 
 These are the guidelines we try to follow while working on the starter kit. We welcome contributions!
 
 ## Got a Question or Problem?
 
-We are at an early stage of development however if you have questions about how to use the toolkit please get in touch. _How?_
+We are at an early stage of development however if you have questions about how to use the toolkit please get in touch using our [Gitter room](https://gitter.im/IBM-Blockchain-Starter-Kit/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link).
 
 ## Found a Bug?
 
-If you find a bug in the source code, you can help us by submitting an issue to the appropriate GitHub Repository. Even better, you can submit a Pull Request with a fix. _Include summary of the different repos?_
+If you find a bug, you can help us by reporting the [issue](https://github.com/IBM-Blockchain-Starter-Kit/build-lib/issues):
+
+- If there is already an issue open for the problem, any additional information you can provide would be really useful.
+
+- If there is not already an issue open, please create one and include as much detail as possible to help us track down the problem.
+
+Even better, you can submit a Pull Request with a fix!
 
 ## Our Development Process
 
