@@ -1,6 +1,6 @@
 _These are draft contributing guidelines which should live in each repo once they are complete_
 
-- [ ] build-lib
+- [x] build-lib
 
 # Contributing to Blockchain Starter Kit
 
