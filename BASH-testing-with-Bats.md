@@ -1,8 +1,7 @@
 # BATS Testing Framework
 
 ## What is BATS?
-
-
+Bats stands for Bash Automated Testing System.
 
 ## Installing BATs
 
@@ -11,6 +10,18 @@
 3.	./install.sh /usr/local 
 
 Note – Bats can also be installed using Homebrew, the npm package or in Docker. Visit the repository’s README
+
+## Setting up a Bats file
+## Running and Analyzing a Test 
+•	Check mark for passed test “x” for failure
+•	Exits with a 1 for failure and 0 for pass
+Sample output…
+ 
+Bats is TAP-compliant: 
+o	Automatic when not connected to terminal 
+o	To force TAP use “--tap” :  bats --tap test.bats 
+Sample output…
+ 
 
 ## Stubbing
 
@@ -27,7 +38,7 @@ Original Bats repo wiki: https://github.com/sstephenson/bats/wiki/
 Original Bats repo README:https://github.com/sstephenson/bats/blob/master/README.md
 
 
-## Lessons from hours of debugging:
+## Important things to note:
 1. Stubbing only applies to bats `run <program>` context
 2. Stubbing is not applied to expressions within `$()` stored in variables
 3. Environment variables will be effective within script executed in `bats run` context only if exported within the test, but will be effective without being exported in the test when executed in bash `source <program>` context
