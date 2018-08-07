@@ -4,9 +4,9 @@
 - [Introduction](#introduction)
 - [Tools](#tools)
   - [Toolchains](#toolchains)
-- [Command Line Interfaces](#command-line-interfaces)
+  - [Command Line Interfaces](#command-line-interfaces)
 - [Samples](#samples)
-  - [Example 1](#example-1
+  - [Example 1](#example-1)
 
 ## Introduction 
 
@@ -34,7 +34,10 @@ Check out the toolchains [**here**](https://github.com/IBM-Blockchain-Starter-Ki
 
 ### Command Line Interfaces (WIP)
 
-We have built a comprehensive build-test-deploy framework for developing smart contracts within Hyperledger frameworks. This framework is used within the delivery pipelines created by the bluemix toolchains in this kit. You can check out the scripts [**here**](https://github.com/IBM-Blockchain-Starter-Kit/build-lib). We are planning on releasing a contained CLI which employs these scripts soon!
+We have built a comprehensive build-test-deploy framework for developing smart contracts within Hyperledger frameworks. This framework is used within the delivery pipelines created by the bluemix toolchains in this kit.  We are planning on releasing a contained CLI which employs these scripts soon!
+
+Check out the scripts [**here**](https://github.com/IBM-Blockchain-Starter-Kit/build-lib).
 
 ## Samples
 
+### Example 1
