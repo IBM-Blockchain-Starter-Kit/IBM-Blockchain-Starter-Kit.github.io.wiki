@@ -45,4 +45,4 @@ Check out the scripting library [**here**](https://github.com/IBM-Blockchain-Sta
 
 # Samples
 
-## Example 1
+## [Composer Walkthrough: Vehicle Manufacture Example](https://github.com/IBM-Blockchain/vehicle-manufacture)
