@@ -18,13 +18,32 @@ If you would like to contribute to the kit, check out our [contributing guide](h
 
 ## Tools
 
-### [Toolchains](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain)
+### Toolchains
 
-For each layer of the application stack, we have created a custom [bluemix toolchain](https://console.bluemix.net/docs/services/ContinuousDelivery/toolchains_about.html#toolchains_about) template that configures the relevant development environment with version tracking and continuous integration for building/testing/deploying source code updates. 
+For each layer of the application stack, we have created a custom [bluemix toolchain](https://console.bluemix.net/docs/services/ContinuousDelivery/toolchains_about.html#toolchains_about) template. This template configures the relevant development environment with version tracking (cloning from [scaffolding](#scaffolding-code)) and continuous integration (using our [build-test-deploy framework](#command-line-interfaces-(wip)).
 
-### [Command Line Interfaces (WIP)](https://github.com/IBM-Blockchain-Starter-Kit/build-lib)
+Check out the toolchains [**here**](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain).
+
+### Scaffolding Code
+
+We have created several repositories which can serve as the foundational structure and default configuration for each layer of the stack. 
+
+**Smart Contract Layer:**
+[Fabric: NodeJS](https://github.com/IBM-Blockchain-Starter-Kit/nodejs-chaincode-bootstrap)
+[Fabric: goLang](https://github.com/IBM-Blockchain-Starter-Kit/chaincode-bootstrap)
+[Composer: JS/bna](https://github.com/IBM-Blockchain-Starter-Kit/chaincode-bootstrap)
+
+**API Layer: (WIP)**
+[Express](https://github.com/IBM-Blockchain-Starter-Kit/api-bootstrap)
+
+**UI Layer: (WIP)**
+*Coming Soon...*
+
+### Command Line Interfaces (WIP)
 
 We have built a comprehensive build-test-deploy framework for developing smart contracts within Hyperledger frameworks. This framework is used within the delivery pipelines created by the bluemix toolchains in this kit.  We are planning on releasing a contained CLI which employs these scripts soon!
+
+Check out the scripting library [**here**](https://github.com/IBM-Blockchain-Starter-Kit/build-lib).
 
 ## Samples
 
