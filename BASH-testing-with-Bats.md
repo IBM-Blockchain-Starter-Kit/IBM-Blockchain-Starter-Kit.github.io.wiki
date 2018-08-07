@@ -6,6 +6,12 @@
 
 ## Installing BATs
 
+1.	git clone https://github.com/bats-core/bats-core.git
+2.	cd bats
+3.	./install.sh /usr/local 
+
+Note – Bats can also be installed using Homebrew, the npm package or in Docker. Visit the repository’s README
+
 ## Stubbing
 
 ## BATs Resources
@@ -15,6 +21,10 @@ Once you have installed Bats, you will have access to the bats manuals
 $ man 1 bats 
 $ man 7 bats
 ```
+Also, see the documentation provided on the Bats Repositories
+Bats repository:  https://github.com/bats-core/bats-core
+Original Bats Repo: https://github.com/sstephenson/bats/wiki/ 
+
 
 ### Lessons from hours of debugging:
 1. Stubbing only applies to bats `run <program>` context
