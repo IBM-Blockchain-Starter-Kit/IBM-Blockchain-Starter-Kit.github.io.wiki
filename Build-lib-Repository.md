@@ -1,7 +1,16 @@
+**Table of Contents**
+[About the Build-lib](All-About-the-Build-lib)
+
+# All About the Build-lib
+
+The Build-lib Repository is about the
+
+
+
 # BATS Testing Framework
 
 ## What is Bats?
-Bats, or Bash Automated Testing System,is the testing framework that we use to produce tests for our scripts.
+Bats, or Bash Automated Testing System,is the testing framework that we use to produce tests for our scripts in the build-lib repository.
 
 ## Installing BATs
 
