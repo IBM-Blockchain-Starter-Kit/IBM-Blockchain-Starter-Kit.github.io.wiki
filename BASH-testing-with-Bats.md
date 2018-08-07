@@ -15,7 +15,14 @@ Note – Bats can also be installed using Homebrew, the npm package or in Docker
 ## Running and Analyzing a Test 
 •	Check mark for passed test “x” for failure
 •	Exits with a 1 for failure and 0 for pass
-Sample output…
+  **Sample output:**
+  ```
+ - [x] name of test one
+  name of test two 
+
+  2 tests, 0 failures 
+  ```
+
  
 Bats is TAP-compliant: 
 o	Automatic when not connected to terminal 
@@ -36,7 +43,6 @@ $ man 7 bats
 Bats-core repository README: https://github.com/bats-core/bats-core/blob/master/README.md 
 Original Bats repo wiki: https://github.com/sstephenson/bats/wiki/  
 Original Bats repo README:https://github.com/sstephenson/bats/blob/master/README.md
-
 
 ## Important things to note:
 1. Stubbing only applies to bats `run <program>` context
