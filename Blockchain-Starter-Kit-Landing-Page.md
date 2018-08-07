@@ -34,10 +34,10 @@ We have created several repositories which can serve as the foundational structu
 ### API Scaffolding
 [Express](https://github.com/IBM-Blockchain-Starter-Kit/api-bootstrap)   
 
-### UI Scaffolding (WIP)**
+### UI Scaffolding (WIP)
 *Coming Soon...*
 
-## Command Line Interfaces (WIP)
+## Build Test Deploy Framework (WIP)
 
 We have built a comprehensive build-test-deploy framework for developing smart contracts within Hyperledger frameworks. This framework is used within the delivery pipelines created by the bluemix toolchains in this kit.  We are planning on releasing a contained CLI which employs these scripts soon!
 
