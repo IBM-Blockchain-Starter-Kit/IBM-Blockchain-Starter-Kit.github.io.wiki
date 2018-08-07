@@ -15,13 +15,12 @@ Note – Bats can also be installed using Homebrew, the npm package or in Docker
 ## Stubbing
 
 ## BATs Resources
-Once you have installed Bats, you will have access to the bats manuals
-
+**Once you have installed Bats, you will have access to the bats manuals:**
 ```
 $ man 1 bats 
 $ man 7 bats
 ```
-**Further documentation is provided on the Bats Repositories**
+**Further documentation is provided on the Bats Repositories:**
 
 Bats-core repository: https://github.com/bats-core/bats-core/blob/master/README.md
 Original Bats Repo: https://github.com/sstephenson/bats/wiki/ 
