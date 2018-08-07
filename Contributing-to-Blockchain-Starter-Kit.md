@@ -27,7 +27,7 @@ We use GitHub to host code, to track issues and feature requests, as well as acc
 We use our own forks and [Github Flow](https://guides.github.com/introduction/flow/index.html) to deliver changes to the code:
 
 1. Fork the repo and create your branch from `master`.
-2. If you've added code that should be tested, add tests.
+2. If you've added code that should be tested, add tests using [Bats](https://github.com/IBM-Blockchain-Starter-Kit/IBM-Blockchain-Starter-Kit.github.io/wiki/Formal-Bash-Testing).
 3. If you've added any new features or made breaking changes, update the documentation.
 4. Ensure all the tests pass.
 5. Include a descriptive message and the [Developer Certificate of Origin (DCO) sign-off](https://github.com/probot/dco#how-it-works) on all commit messages.
