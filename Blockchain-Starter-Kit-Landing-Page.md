@@ -18,17 +18,13 @@ If you would like to contribute to the kit, check out our [contributing guide](h
 
 ## Tools
 
-### Toolchains
+### [Toolchains](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain)
 
 For each layer of the application stack, we have created a custom [bluemix toolchain](https://console.bluemix.net/docs/services/ContinuousDelivery/toolchains_about.html#toolchains_about) template that configures the relevant development environment with version tracking and continuous integration for building/testing/deploying source code updates. 
 
-Check out the toolchains [**here**](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain).
-
-### Command Line Interfaces (WIP)
+### [Command Line Interfaces (WIP)](https://github.com/IBM-Blockchain-Starter-Kit/build-lib)
 
 We have built a comprehensive build-test-deploy framework for developing smart contracts within Hyperledger frameworks. This framework is used within the delivery pipelines created by the bluemix toolchains in this kit.  We are planning on releasing a contained CLI which employs these scripts soon!
-
-Check out the scripts [**here**](https://github.com/IBM-Blockchain-Starter-Kit/build-lib).
 
 ## Samples
 
