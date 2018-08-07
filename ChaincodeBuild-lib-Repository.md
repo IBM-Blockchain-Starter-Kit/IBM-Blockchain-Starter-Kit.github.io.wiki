@@ -3,7 +3,7 @@
 
 # All About the Build-lib
 
-The Build-lib Repository is about the
+The Build-lib Repository is about contains the scripts that prepare, build, test, and deploy the 
 
 
 
