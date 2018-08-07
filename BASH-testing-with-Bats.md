@@ -21,9 +21,11 @@ Once you have installed Bats, you will have access to the bats manuals
 $ man 1 bats 
 $ man 7 bats
 ```
-Also, see the documentation provided on the Bats Repositories
-Bats repository:  https://github.com/bats-core/bats-core
+Further documentation is provided on the Bats Repositories
+
+Bats-core repository: https://github.com/bats-core/bats-core/blob/master/README.md
 Original Bats Repo: https://github.com/sstephenson/bats/wiki/ 
+                    https://github.com/sstephenson/bats/blob/master/README.md
 
 
 ### Lessons from hours of debugging:
