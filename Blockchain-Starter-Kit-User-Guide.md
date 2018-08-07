@@ -5,11 +5,8 @@
 - [Tools](#tools)
   - [Toolchains](#toolchains)
 - [Command Line Interfaces](#command-line-interfaces)
-- [Create a Blockchain project](#create-a-blockchain-project)
-  - [Chaincode Layer](#chaincode-layer)
-  - [API Layer](#api-layer)
-  - [UI Layer](#ui-layer)
 - [Samples](#samples)
+  - [Example 1](#example-1
 
 ## Introduction 
 
@@ -17,7 +14,7 @@ This starter kit is intended to bootstrap your full-stack development experience
 
 A typical permissionable blockchain application stack has 3 highly coupled layers:
 
-1. **Smart Contracts** (i.e. chaincode)for defining business logic as permissionable state transitions within the ledger
+1. **Smart Contracts** (i.e. chaincode) for defining business logic as permissionable state transitions within the ledger
 2. **REST API Server** for exposing a uniform interface to invoke smart contracts with (i.e. web)
 3. **UI Interface** for creating a sensible user experience (i.e. linking buttons to api endpoints)
 
@@ -33,28 +30,11 @@ If you would like to contribute to the kit, check out our [contributing guide](h
 
 For each layer of the application stack, we have created a custom [bluemix toolchain](https://console.bluemix.net/docs/services/ContinuousDelivery/toolchains_about.html#toolchains_about) template that configures the relevant development environment with version tracking and continuous integration for building/testing/deploying source code updates. 
 
-Check out the toolchains **[here](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain)**.
+Check out the toolchains [**here**](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain).
 
-### Command Line Interfaces
+### Command Line Interfaces (WIP)
 
-## Create a Blockchain project
-Follow the steps below to set up and deploy the chaincode, API and UI layers.
-
-### Chaincode Layer 
-
-#### Choose your desired platform
-
-|One-Click Toolchain Creation|Platform|Language|
-|---------|----------|----------|
-|[![Deploy To Bluemix](https://console.ng.bluemix.net/devops/graphics/create_toolchain_button.png)](https://console.ng.bluemix.net/devops/setup/deploy/?repository=https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain&branch=chaincode&platform=go&bootstrapRepo=https://github.com/IBM-Blockchain-Starter-Kit/chaincode-bootstrap.git)| Fabric | GoLang
-
-For more details on the chaincode branch, click **[here](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/chaincode)**
-
-### API Layer 
-This layer is still under production. 
-More details on this layer will be **[here](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/api)**
-
-### UI Layer 
-This layer is still under production. 
+We have built a comprehensive build-test-deploy framework for developing smart contracts within Hyperledger frameworks. This framework is used within the delivery pipelines created by the bluemix toolchains in this kit. You can check out the scripts [**here**](https://github.com/IBM-Blockchain-Starter-Kit/build-lib). We are planning on releasing a contained CLI which employs these scripts soon!
 
 ## Samples
+
