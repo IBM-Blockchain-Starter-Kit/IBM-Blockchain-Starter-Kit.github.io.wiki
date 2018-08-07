@@ -1,7 +1,7 @@
 # BATS Testing Framework
 
-## What is BATS?
-Bats stands for Bash Automated Testing System.
+## What is Bats?
+Bats, or Bash Automated Testing System,is the testing framework that we use to produce tests for our scripts.
 
 ## Installing BATs
 
