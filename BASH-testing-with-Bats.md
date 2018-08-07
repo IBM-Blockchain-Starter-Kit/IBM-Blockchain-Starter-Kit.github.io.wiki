@@ -17,7 +17,7 @@ Note – Bats can also be installed using Homebrew, the npm package or in Docker
 •	Exits with a 1 for failure and 0 for pass
   **Sample output:**
   ```
--[x] name of test one
+  name of test one
   name of test two 
 
   2 tests, 0 failures 
