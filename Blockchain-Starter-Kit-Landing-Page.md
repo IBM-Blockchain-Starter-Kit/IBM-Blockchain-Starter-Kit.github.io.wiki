@@ -18,7 +18,7 @@ If you would like to contribute to the kit, check out our [contributing guide](h
 
 ## Toolchains
 
-For each layer of the application stack, we have created a custom [bluemix toolchain](https://console.bluemix.net/docs/services/ContinuousDelivery/toolchains_about.html#toolchains_about) template. This template configures the relevant development environment with version tracking (cloning from [scaffolding](#scaffolding-code)) and continuous integration (using our [build-test-deploy framework](#command-line-interfaces-(wip)).
+For each layer of the application stack, we have created a custom [bluemix toolchain](https://console.bluemix.net/docs/services/ContinuousDelivery/toolchains_about.html#toolchains_about) template. This template configures the relevant development environment with version tracking (cloning from a scaffolding repo) and continuous integration (using our build-test-deploy framework).
 
 Check out the toolchains [**here**](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain).
 
@@ -26,15 +26,15 @@ Check out the toolchains [**here**](https://github.com/IBM-Blockchain-Starter-Ki
 
 We have created several repositories which can serve as the foundational structure and default configuration for each layer of the stack. 
 
-**Smart Contract Layer:**
+### Smart Contract Scaffolding
 [Fabric: NodeJS](https://github.com/IBM-Blockchain-Starter-Kit/nodejs-chaincode-bootstrap)  
 [Fabric: goLang](https://github.com/IBM-Blockchain-Starter-Kit/chaincode-bootstrap)  
 [Composer: JS/bna](https://github.com/IBM-Blockchain-Starter-Kit/chaincode-bootstrap)  
  
-**API Layer: (WIP)**
+### API Scaffolding
 [Express](https://github.com/IBM-Blockchain-Starter-Kit/api-bootstrap) . 
 
-**UI Layer: (WIP)**
+### UI Scaffolding (WIP)**
 *Coming Soon...*
 
 ## Command Line Interfaces (WIP)
