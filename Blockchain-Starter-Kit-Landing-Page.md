@@ -32,7 +32,7 @@ We have created several repositories which can serve as the foundational structu
 [Composer: JS/bna](https://github.com/IBM-Blockchain-Starter-Kit/chaincode-bootstrap)  
  
 ### API Scaffolding
-[Express](https://github.com/IBM-Blockchain-Starter-Kit/api-bootstrap)   
+[Fabric: Express](https://github.com/IBM-Blockchain-Starter-Kit/api-bootstrap)   
 
 ### UI Scaffolding (WIP)
 *Coming Soon...*
