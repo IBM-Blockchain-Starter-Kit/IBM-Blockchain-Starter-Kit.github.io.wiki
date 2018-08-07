@@ -27,15 +27,12 @@ Check out the toolchains [**here**](https://github.com/IBM-Blockchain-Starter-Ki
 We have created several repositories which can serve as the foundational structure and default configuration for each layer of the stack. 
 
 **Smart Contract Layer:**
-
-[Fabric: NodeJS](https://github.com/IBM-Blockchain-Starter-Kit/nodejs-chaincode-bootstrap)
-
-[Fabric: goLang](https://github.com/IBM-Blockchain-Starter-Kit/chaincode-bootstrap)
-
-[Composer: JS/bna](https://github.com/IBM-Blockchain-Starter-Kit/chaincode-bootstrap)
+[Fabric: NodeJS](https://github.com/IBM-Blockchain-Starter-Kit/nodejs-chaincode-bootstrap) . 
+[Fabric: goLang](https://github.com/IBM-Blockchain-Starter-Kit/chaincode-bootstrap) . 
+[Composer: JS/bna](https://github.com/IBM-Blockchain-Starter-Kit/chaincode-bootstrap) . 
 
 **API Layer: (WIP)**
-[Express](https://github.com/IBM-Blockchain-Starter-Kit/api-bootstrap)
+[Express](https://github.com/IBM-Blockchain-Starter-Kit/api-bootstrap) . 
 
 **UI Layer: (WIP)**
 *Coming Soon...*
