@@ -76,7 +76,7 @@ We use our own forks and [Github Flow](https://guides.github.com/introduction/fl
 3. If you've added any new features or made breaking changes, update the documentation.
 4. Ensure all the tests pass.
 5. Include a descriptive message and the [Developer Certificate of Origin (DCO) sign-off](https://github.com/probot/dco#how-it-works) on all commit messages.
-6. Issue a pull request!
+6. Issue a pull request so that we can review your changes!
 
 ### Coding Style
 
