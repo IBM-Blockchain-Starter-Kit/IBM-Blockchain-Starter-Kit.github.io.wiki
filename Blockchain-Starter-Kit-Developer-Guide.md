@@ -7,7 +7,7 @@ _These are draft contributing guidelines which should live in each repo once the
 
 This kit is intended to simplify the process of setting up Hyperledger blockchain projects by providing a bootstrap for the chaincode, API, and UI layers. It supports production using Hyperledger Fabric and Hyperledger Composure.
 
-##Table of contents
+## Table of contents
 [Goals](goals)
 [Progress](progress)
 [Structure](structure)
