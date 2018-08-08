@@ -1,3 +1,8 @@
+
+_These are draft contributing guidelines which should live in each repo once they are complete_
+
+- [x] build-lib
+
 # Welcome to the IBM Blockchain Starter Kit!
 
 This kit is intended to simplify the process of setting up Hyperledger blockchain projects by providing a bootstrap for the chaincode, API, and UI layers. It supports production using Hyperledger Fabric and Hyperledger Composure.
@@ -7,6 +12,11 @@ This kit is intended to simplify the process of setting up Hyperledger blockchai
 * Support first blockchain cloud deployment and exploration for novice user
 * Support typical Blockchain MVP production architecture
 * Share as much well tested modular code as possible between both
+
+## Progress
+
+* A working version of the chaincode layer exists
+* We are currently tracking work items using [ZenHub](https://app.zenhub.com/)
 
 ## Structure
 This starter kit provides support for 3 components, and is therefore split into 3 layers: Chaincode, API and UI.
@@ -19,14 +29,6 @@ This starter kit provides support for 3 components, and is therefore split into 
 
 #### 3. UI layer
 * Coming Soon...
-
-## Progress
-* A working version of the chaincode layer exists
-* We are currently tracking work items using [ZenHub](https://app.zenhub.com/)
-
-_These are draft contributing guidelines which should live in each repo once they are complete_
-
-- [x] build-lib
 
 # Contributing to Blockchain Starter Kit
 
