@@ -15,10 +15,10 @@ This starter kit provides support for 3 components, and is therefore split into 
 * Navigate to the chaincode branch of the blockchain-toolchain repository to setup your [chaincode](https://github.com/IBM-Blockchain-Starter-Kit/blockchain-toolchain/tree/chaincode)! 
 
 #### 2. API layer
-* Under production
+* Coming Soon...
 
 #### 3. UI layer
-* Under production
+* Coming Soon...
 
 ## Progress
 * A working version of the chaincode layer exists
