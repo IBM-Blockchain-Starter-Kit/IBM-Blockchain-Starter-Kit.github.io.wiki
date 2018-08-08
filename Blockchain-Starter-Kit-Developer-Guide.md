@@ -30,11 +30,12 @@ This starter kit provides support for 3 components, and is therefore split into 
 #### 3. UI layer
 * Coming Soon...
 
-# Contributing to Blockchain Starter Kit
+## How to Contribute to Blockchain Starter Kit
 
-These are the guidelines we try to follow while working on the starter kit. We welcome contributions!
+These are the guidelines we follow while working on the starter kit. Read through them below to learn more.
+We welcome contributions!
 
-## Got a Question or Problem?
+### Got a Question or Problem?
 
 We are at an early stage of development however if you have questions about how to use the toolkit please get in touch using our [Gitter room](https://gitter.im/IBM-Blockchain-Starter-Kit/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link).
 
