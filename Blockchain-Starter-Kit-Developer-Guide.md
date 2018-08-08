@@ -41,9 +41,9 @@ This starter kit provides support for 3 components, and is therefore split into 
 
 The chaincode layer is comprised of 4 git repositories:
 
-**build-lib**
-**blockchain-toolchain**
-**nodejs-chaincode-bootstrap**
+**build-lib**  
+**blockchain-toolchain**  
+**nodejs-chaincode-bootstrap**  
 **chaincode-bootstrap**
 
 
