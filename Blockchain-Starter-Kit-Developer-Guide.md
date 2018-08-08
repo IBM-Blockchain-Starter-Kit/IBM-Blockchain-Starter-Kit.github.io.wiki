@@ -9,19 +9,19 @@ This kit is intended to simplify the process of setting up Hyperledger blockchai
 
 ## Table of contents  
 
-[Goals](goals)
-[Progress](progress)
-[Structure](structure)  
-* [Chaincode Layer](chaincode-layer)   
-* [API Layer](api-layer)
-* [UI Layer](ui-layer)
-[How to Contribute to Blockchain Starter Kit](how-to-ontribute-to-blockchain-starter-kit)
-[Got a Question or Problem?](got-a-question-or-problem?)
-[Found a Bug?](found-a-bug?)
-[Our Development Process](our-development-process)
-[Coding Style](coding-style)
-[Git Cheatsheet](git-cheatsheet)
-[Git Resources](git-resources)
+* [Goals](goals)
+* [Progress](progress)
+* [Structure](structure)  
+   * [Chaincode Layer](chaincode-layer)   
+   * [API Layer](api-layer)
+   * [UI Layer](ui-layer)  
+* [How to Contribute to Blockchain Starter Kit](how-to-ontribute-to-blockchain-starter-kit)  
+* [Got a Question or Problem?](got-a-question-or-problem?)  
+* [Found a Bug?](found-a-bug?)  
+* [Our Development Process](our-development-process)  
+* [Coding Style](coding-style)  
+* [Git Cheatsheet](git-cheatsheet)  
+* [Git Resources](git-resources)
 
 ## Goals
 
