@@ -7,13 +7,14 @@ _These are draft contributing guidelines which should live in each repo once the
 
 This kit is intended to simplify the process of setting up Hyperledger blockchain projects by providing a bootstrap for the chaincode, API, and UI layers. It supports production using Hyperledger Fabric and Hyperledger Composure.
 
-## Table of contents
+## Table of contents  
+
 [Goals](goals)
 [Progress](progress)
-[Structure](structure)
-*[Chaincode Layer](chaincode-layer)
-*[API Layer](api-layer)
-*[UI Layer](ui-layer)
+[Structure](structure)  
+* [Chaincode Layer](chaincode-layer)   
+* [API Layer](api-layer)
+* [UI Layer](ui-layer)
 [How to Contribute to Blockchain Starter Kit](how-to-ontribute-to-blockchain-starter-kit)
 [Got a Question or Problem?](got-a-question-or-problem?)
 [Found a Bug?](found-a-bug?)
