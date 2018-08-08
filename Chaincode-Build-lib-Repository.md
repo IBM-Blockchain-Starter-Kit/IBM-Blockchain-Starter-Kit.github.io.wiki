@@ -3,7 +3,7 @@
 
 # All About the Build-lib
 
-The Build-lib Repository is about contains the scripts that prepare, build, test, and deploy the 
+The Build-lib Repository is contains the scripts that prepare, build, test, and deploy your chaincode. When each l
 
 
 
