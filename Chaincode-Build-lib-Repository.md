@@ -16,6 +16,12 @@ The Build-lib Repository is contains the scripts that prepare, build, test, and 
 
 # Environment Variables 
 
+The environment variables can be 
+
+# Travis CI 
+
+When pull requests are created against the build-lib repository, they will be automatically checked using travis integration
+
 # Bats Testing Framework
 
 ## What is Bats?
