@@ -39,7 +39,7 @@ $ brew install bats-core
 
 ## Setting up a Bats file  
     
-**example**
+**Sample Test:**
 ```
 @test "test.sh: should exist and be executable" {
   [ -x "${SCRIPT_DIR}/go-chaincode/build.sh" ]
@@ -51,7 +51,7 @@ $ brew install bats-core
 •       “x” for failure  
 •	Exits with a 1 for failure and 0 for pass  
 
-**Sample output:**
+**Sample Output:**
  ```
   x name of test one
   ✓ name of test two 
@@ -66,7 +66,7 @@ Bats is TAP-compliant:
   bats --tap test.bats 
 ```
 
-**Sample output:**
+**Sample Output:**
 ```
   1..2
   ok 1 name of test one
