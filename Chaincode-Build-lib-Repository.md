@@ -20,7 +20,7 @@ $ brew install bats-core
 ```
 2. Install bats-mock to enable stubbing
 
-**Note – Bats can also be installed using from the source or in Docker. Visit the bats-core repository’s [README](https://github.com/bats-core/bats-core/blob/master/README.md)**
+**Note – Bats can also be installed using from the source or in Docker. Visit the bats-core repository’s [README](https://github.com/bats-core/bats-core/blob/master/README.md#installing-bats-from-source)**
 
 ## Setting up a Bats file
 ## Running and Analyzing a Test 
