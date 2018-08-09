@@ -1,5 +1,13 @@
 **Table of Contents**  
-[About the Build-lib](all-about-the-build-lib)
+* [All About the Build-lib](#all-about-the-build-lib)
+* [Environment Variables](#environment-variables)
+* [Bats Testing Framework](#bats-testing-framework)
+   * [What is Bats?](#what-is-bats?)
+   * [Installing Bats](#installing-bats)
+   * [Setting up a Bats file](#setting-up-a-bats-file)
+   * [Running and Analyzing a Test](#running-and-analyzing-a-test)
+   * [Stubbing](#stubbing)
+   * [Bats Resources](#bats-resources)
 
 # All About the Build-lib
 
