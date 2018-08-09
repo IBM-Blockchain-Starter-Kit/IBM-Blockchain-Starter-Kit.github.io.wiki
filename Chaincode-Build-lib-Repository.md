@@ -5,7 +5,7 @@
 
 The Build-lib Repository is contains the scripts that prepare, build, test, and deploy your chaincode. When each l
 
-
+# Environment Variables 
 
 # BATS Testing Framework
 
@@ -26,10 +26,10 @@ Note – Bats can also be installed using Homebrew, the npm package or in Docker
 •	Exits with a 1 for failure and 0 for pass
   **Sample output:**
   ```
-  name of test one
-  name of test two 
+  x name of test one
+  :heavy_check_mark: name of test two 
 
-  2 tests, 0 failures 
+  2 tests, 1 failures 
   ```
 
 Bats is TAP-compliant: 
