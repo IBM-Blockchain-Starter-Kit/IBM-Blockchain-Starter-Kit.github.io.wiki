@@ -1,14 +1,15 @@
 **Table of Contents**  
 * [All About the Build-lib](#all-about-the-build-lib)
 * [Environment Variables](#environment-variables)
-* [Bats Testing Framework](#bats-testing-framework)
-   * [What is Bats?](#what-is-bats?)
-   * [Installing Bats](#installing-bats)
-   * [Setting up a Bats file](#setting-up-a-bats-file)
-   * [Running and Analyzing a Test](#running-and-analyzing-a-test)
-   * [Stubbing](#stubbing)
-   * [Bats Resources](#bats-resources)
-   * [Important things to note](#important-things-to-note)
+* [Testing Frameworks](#testing-framework)
+   * [Bats](#bats)
+      * [What is Bats?](#what-is-bats?)
+      * [Installing Bats](#installing-bats)
+      * [Setting up a Bats file](#setting-up-a-bats-file)
+      * [Running and Analyzing a Test](#running-and-analyzing-a-test)
+      * [Stubbing](#stubbing)
+      * [Bats Resources](#bats-resources)
+      * [Important things to note](#important-things-to-note)
 
 # All About the Build-lib
 
@@ -35,12 +36,13 @@ export CONFIGPATH=${CONFIGPATH:="deploy_config.json"}
 export HLF_VERSION=${HLF_VERSION:="1.0.4"}
 export FABRIC_SRC_DIR=${ROOTDIR}/fabric-${HLF_VERSION}
 ```
+# Testing Frameworks
 
-# Travis CI 
+## Travis CI 
 
 When pull requests are created against the build-lib repository, they will be automatically checked using travis integration
 
-# Bats Testing Framework
+## Bats 
 
 ## What is Bats?
 Bats, or Bash Automated Testing System,is the testing framework that we use to produce tests for our scripts in the build-lib repository.
