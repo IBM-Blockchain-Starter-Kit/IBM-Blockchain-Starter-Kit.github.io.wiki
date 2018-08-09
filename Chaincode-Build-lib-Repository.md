@@ -52,9 +52,9 @@ $ brew install bats-core
   **Sample output:**
   ```
   x name of test one
-  x name of test two 
+  ✓ name of test two 
 
-  2 tests, 2 failures 
+  2 tests, 1 failures 
   ```
 
 Bats is TAP-compliant: 
