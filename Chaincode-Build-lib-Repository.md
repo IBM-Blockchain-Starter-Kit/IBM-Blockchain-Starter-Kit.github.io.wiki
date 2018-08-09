@@ -18,7 +18,7 @@ Bats, or Bash Automated Testing System,is the testing framework that we use to p
 ```
 $ brew install bats-core
 ```
-2.      install bats-mock to enable stubbing
+2. install bats-mock to enable stubbing
 
 **Note – Bats can also be installed using from the source or in Docker. Visit the repository’s README**
 
