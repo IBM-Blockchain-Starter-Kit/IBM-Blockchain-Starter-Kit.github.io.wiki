@@ -8,7 +8,7 @@
    * [Running and Analyzing a Test](#running-and-analyzing-a-test)
    * [Stubbing](#stubbing)
    * [Bats Resources](#bats-resources)
-   * [Important things to note](#important-things-to-note:)
+   * [Important things to note](#important-things-to-note)
 
 # All About the Build-lib
 
