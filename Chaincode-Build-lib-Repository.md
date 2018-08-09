@@ -8,7 +8,7 @@
    * [Running and Analyzing a Test](#running-and-analyzing-a-test)
    * [Stubbing](#stubbing)
    * [Bats Resources](#bats-resources)
-   * [Important things to note:](#important-things-to-note:)
+   * [Important things to note](#important-things-to-note:)
 
 # All About the Build-lib
 
@@ -74,7 +74,7 @@ Bats-core repository README: https://github.com/bats-core/bats-core/blob/master/
 Original Bats repo wiki: https://github.com/sstephenson/bats/wiki/  
 Original Bats repo README:https://github.com/sstephenson/bats/blob/master/README.md
 
-## Important things to note:
+## Important things to note
 1. Stubbing only applies to bats `run <program>` context
 2. Stubbing is not applied to expressions within `$()` stored in variables
 3. Environment variables will be effective within script executed in `bats run` context only if exported within the test, but will be effective without being exported in the test when executed in bash `source <program>` context
