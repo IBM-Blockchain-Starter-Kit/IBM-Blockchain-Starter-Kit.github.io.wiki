@@ -2,6 +2,7 @@
 * [All About the Build-lib](#all-about-the-build-lib)
 * [Environment Variables](#environment-variables)
 * [Testing Frameworks](#testing-framework)
+   * [Travis CI](#travis-ci)
    * [Bats](#bats)
       * [What is Bats?](#what-is-bats?)
       * [Installing Bats](#installing-bats)
@@ -44,10 +45,10 @@ When pull requests are created against the build-lib repository, they will be au
 
 ## Bats 
 
-## What is Bats?
+### What is Bats?
 Bats, or Bash Automated Testing System,is the testing framework that we use to produce tests for our scripts in the build-lib repository.
 
-## Installing Bats
+### Installing Bats
 
 1. Navigate to the top level directory and run the following command:	
 ```
@@ -57,7 +58,7 @@ $ brew install bats-core
 
 **Note** – Bats can also be installed using from the [source](https://github.com/bats-core/bats-core/blob/master/README.md#installing-bats-from-source) or run in a [Docker image](https://github.com/bats-core/bats-core/blob/master/README.md#running-bats-in-docker).
 
-## Setting up a Bats file  
+### Setting up a Bats file  
     
 **Sample Test:**
 ```
@@ -66,7 +67,7 @@ $ brew install bats-core
 }
 
 ```
-## Running and Analyzing a Test 
+### Running and Analyzing a Test 
 •	"✓" for passed test   
 •       “x” for failure  
 •	Exits with a 1 for failure and 0 for pass  
@@ -93,13 +94,13 @@ Bats is TAP-compliant:
   ok 2 name of test two 
 ```
 
-## Stubbing
+### Stubbing
 
 1. Navigate to the top level directory and run the following command:
 ``` 
  git clone --branch v1.0.1 --depth 1 https://github.com/jasonkarns/bats-mock.git
 ```
-## Bats Resources
+### Bats Resources
 **Once you have installed Bats, you will have access to the bats manuals:**
 ```
 $ man 1 bats 
@@ -111,7 +112,7 @@ Bats-core repository README: https://github.com/bats-core/bats-core/blob/master/
 Original Bats repo wiki: https://github.com/sstephenson/bats/wiki/  
 Original Bats repo README:https://github.com/sstephenson/bats/blob/master/README.md
 
-## Important things to note
+### Important things to note
 1. Stubbing only applies to bats `run <program>` context
 2. Stubbing is not applied to expressions within `$()` stored in variables
 3. Environment variables will be effective within script executed in `bats run` context only if exported within the test, but will be effective without being exported in the test when executed in bash `source <program>` context
