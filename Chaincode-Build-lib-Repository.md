@@ -27,9 +27,9 @@ Note – Bats can also be installed using Homebrew, the npm package or in Docker
   **Sample output:**
   ```
   x name of test one
-  :heavy_check_mark: name of test two 
+  x name of test two 
 
-  2 tests, 1 failures 
+  2 tests, 2 failures 
   ```
 
 Bats is TAP-compliant: 
