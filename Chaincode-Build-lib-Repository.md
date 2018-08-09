@@ -50,8 +50,9 @@ $ brew install bats-core
 •	"✓" for passed test   
 •       “x” for failure  
 •	Exits with a 1 for failure and 0 for pass  
+
 **Sample output:**
-  ```
+ ```
   x name of test one
   ✓ name of test two 
 
@@ -64,6 +65,7 @@ Bats is TAP-compliant:
 ```
   bats --tap test.bats 
 ```
+
 **Sample output:**
 ```
   1..2
