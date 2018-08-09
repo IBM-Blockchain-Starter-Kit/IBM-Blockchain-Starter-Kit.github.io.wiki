@@ -47,7 +47,8 @@ $ brew install bats-core
 
 ```
 ## Running and Analyzing a Test 
-•	Check mark for passed test “x” for failure
+•	"✓" for passed test   
+•       “x” for failure  
 •	Exits with a 1 for failure and 0 for pass
   **Sample output:**
   ```
