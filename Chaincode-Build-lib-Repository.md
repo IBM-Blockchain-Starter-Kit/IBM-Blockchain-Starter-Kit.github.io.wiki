@@ -31,7 +31,15 @@ $ brew install bats-core
 
 **Note** – Bats can also be installed using from the [source](https://github.com/bats-core/bats-core/blob/master/README.md#installing-bats-from-source) or run in a [Docker image](https://github.com/bats-core/bats-core/blob/master/README.md#running-bats-in-docker).
 
-## Setting up a Bats file
+## Setting up a Bats file  
+    
+**example**
+```
+@test "test.sh: should exist and be executable" {
+  [ -x "${SCRIPT_DIR}/go-chaincode/build.sh" ]
+}
+
+```
 ## Running and Analyzing a Test 
 •	Check mark for passed test “x” for failure
 •	Exits with a 1 for failure and 0 for pass
