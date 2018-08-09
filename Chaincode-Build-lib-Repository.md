@@ -14,9 +14,11 @@ Bats, or Bash Automated Testing System,is the testing framework that we use to p
 
 ## Installing BATs
 
-1.	git clone https://github.com/bats-core/bats-core.git
-2.	cd bats
-3.	./install.sh /usr/local 
+1.      navigate to the top level directory 	
+2.      git clone --branch v1.0.2 --depth 1 https://github.com/bats-core/bats-core.git bats
+3.	cd bats
+4.	./install.sh /usr/local 
+5.      install bats-mock to enable stubbing
 
 Note – Bats can also be installed using Homebrew, the npm package or in Docker. Visit the repository’s README
 
@@ -47,6 +49,9 @@ Bats is TAP-compliant:
 
 ## Stubbing
 
+``` 
+ git clone --branch v1.0.1 --depth 1 https://github.com/jasonkarns/bats-mock.git
+```
 ## BATs Resources
 **Once you have installed Bats, you will have access to the bats manuals:**
 ```
