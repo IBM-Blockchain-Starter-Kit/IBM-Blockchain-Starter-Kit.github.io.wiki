@@ -1,5 +1,5 @@
 **Table of Contents**  
-[About the Build-lib](All-About-the-Build-lib)
+[About the Build-lib](all-about-the-build-lib)
 
 # All About the Build-lib
 
