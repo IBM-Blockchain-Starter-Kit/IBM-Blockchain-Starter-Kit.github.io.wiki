@@ -8,6 +8,7 @@
    * [Running and Analyzing a Test](#running-and-analyzing-a-test)
    * [Stubbing](#stubbing)
    * [Bats Resources](#bats-resources)
+   * [Important things to note:](important-things-to-note:)
 
 # All About the Build-lib
 
@@ -15,12 +16,12 @@ The Build-lib Repository is contains the scripts that prepare, build, test, and 
 
 # Environment Variables 
 
-# BATS Testing Framework
+# Bats Testing Framework
 
 ## What is Bats?
 Bats, or Bash Automated Testing System,is the testing framework that we use to produce tests for our scripts in the build-lib repository.
 
-## Installing BATs
+## Installing Bats
 
 1. Navigate to the top level directory and run the following command:	
 ```
@@ -61,7 +62,7 @@ Bats is TAP-compliant:
 ``` 
  git clone --branch v1.0.1 --depth 1 https://github.com/jasonkarns/bats-mock.git
 ```
-## BATs Resources
+## Bats Resources
 **Once you have installed Bats, you will have access to the bats manuals:**
 ```
 $ man 1 bats 
